@@ -37,6 +37,6 @@ int main(int argc, [[maybe_unused]] char* argv[argc+1]) {
             answer += temp;
         }
     }
-    printf("Final solution: %d\n", answer);
+    printf("The final solution: %d\n", answer);
     return EXIT_SUCCESS;
 }
